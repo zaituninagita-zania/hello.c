@@ -1,0 +1,27 @@
+#include <stdio.h>
+int main(void)
+{
+   int num1, num2,sum,diff,product,remainder;
+   float quotient;
+   
+   printf("Enter first number:");
+   scanf("%d",&num1);
+     printf("Enter second number:");
+   scanf("%d",&num2);
+   
+   sum = num1 + num2;
+   diff = num1 - num2;
+   product = num1 * num2;
+   remainder = num1 % num2;
+   quotient = (float) num1 / num2;
+   
+   printf("The sum is: %d + %d = %d\n", num1,num2,sum);
+   printf("the diff is: %d - %d = %d\n", num1,num2,diff);
+   printf("the product is%d * %d = %d\n", num1,num2,product);
+   printf("the remainder is: %d %% %d = %d\n", num1,num2,remainder);
+   printf("the quotient: %d / %d = %.1f\n", num1,num2,quotient);
+   
+ 
+    return 0;
+}
+
